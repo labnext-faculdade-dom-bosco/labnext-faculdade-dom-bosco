@@ -6,7 +6,7 @@
 
 **Centro Universitário Salesiano Dom Bosco, Porto Alegre**
 
-[![Instituição](https://img.shields.io/badge/institui%C3%A7%C3%A3o-Faculdade%20Dom%20Bosco-blue)]()
+[![Instituição](https://img.shields.io/badge/institui%C3%A7%C3%A3o-Centro%20Universitário%20Salesiano%20Dom%20Bosco-blue)]()
 [![Localização](https://img.shields.io/badge/local-Porto%20Alegre%2C%20RS-orange)]()
 
 </div>
